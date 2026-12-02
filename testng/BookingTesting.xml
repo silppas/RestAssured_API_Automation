@@ -1,0 +1,15 @@
+
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Booking Testing Suite">
+    <test name="Booking API smoke tests">
+        <groups>
+            <run>
+                <include name="smoke"/>
+                <include name="booking"/>
+            </run>
+        </groups>
+        <classes>
+            <class name="com.qa.framework.tests.BookingApiTest"/>
+        </classes>
+    </test>
+</suite>

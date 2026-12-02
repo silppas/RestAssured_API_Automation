@@ -1,0 +1,13 @@
+# Build output
+target/
+allure-results/
+allure-report/
+# Logs
+logs/
+*.log
+# OS
+.DS_Store
+Thumbs.db
+# Local secrets
+.env
+.properties
